@@ -153,6 +153,10 @@ h1 em{font-style:normal;color:var(--accent)}
 .panel.dark .soon{color:#F7B6AE;background:rgba(242,151,141,.16)}
 .panel.dark .btn{background:var(--sheet);color:var(--ink)}
 .panel.dark .btn:hover{background:#fff}
+.files{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14px}
+.files a{color:var(--night-soft);text-decoration:underline;text-underline-offset:3px}
+.files a:hover{color:var(--sheet)}
+.meta a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:14px;color:var(--night-soft)}
 .meta span{display:inline-flex;align-items:center;gap:7px}
 .meta span::before{content:"";width:5px;height:5px;border-radius:50%;background:#F2978D}
@@ -205,11 +209,11 @@ footer .brand{font-size:18px;color:var(--ink);margin:0}
 
   <section class="hero">
     <div>
-      <div class="tag"><b>即将开放</b>中英同声传译 · Windows 10 / 11</div>
+      <div class="tag"><b>0.0.1 试用版</b>中英同声传译 · Windows 10 / 11</div>
       <h1><span>你说中文</span><span><em>世界</em>听得懂</span></h1>
       <p class="lede"><span>你说中文 对方听到英文</span><span>对方说英文 你看到中文</span></p>
       <div class="cta">
-        <a class="btn lg" href="#download"><svg><use href="#win"/></svg>下载即将开放</a>
+        <a class="btn lg" href="#download"><svg><use href="#win"/></svg>下载 0.0.1</a>
         <a class="more" href="#flow">看一场会怎么开<svg width="15" height="15"><use href="#arrow"/></svg></a>
       </div>
     </div>
@@ -325,11 +329,13 @@ footer .brand{font-size:18px;color:var(--ink);margin:0}
 
   <div class="duo">
     <div class="panel dark" id="download">
-      <span class="soon">即将开放</span>
+      <span class="soon">0.0.1 试用版</span>
       <h2>下一场会<br>说中文就好</h2>
-      <p>Windows 安装包正在整理，开放后在发布页下载。</p>
-      <a class="btn lg" href="https://github.com/usesimul/usesimul.github.io/releases"><svg><use href="#win"/></svg>查看发布页</a>
-      <div class="meta"><span>Windows 10 和 11</span><span>离线安装，装好就能用</span><span>有 NVIDIA 显卡更快，没有也能用</span></div>
+      <p>Windows 离线安装包，共 5 个文件，约 7.5 GB。全部下载到同一个文件夹，双击 Simul-Setup.exe。试用到 2027 年 1 月 6 日。</p>
+      <a class="btn lg" href="https://github.com/usesimul/usesimul.github.io/releases/tag/v0.0.1"><svg><use href="#win"/></svg>下载 Simul 0.0.1</a>
+      <div class="files"><a href="https://github.com/usesimul/usesimul.github.io/releases/download/v0.0.1/Simul-Setup.exe">Simul-Setup.exe</a><a href="https://github.com/usesimul/usesimul.github.io/releases/download/v0.0.1/Simul-Setup-1.bin">Simul-Setup-1.bin</a><a href="https://github.com/usesimul/usesimul.github.io/releases/download/v0.0.1/Simul-Setup-2.bin">Simul-Setup-2.bin</a><a href="https://github.com/usesimul/usesimul.github.io/releases/download/v0.0.1/Simul-Setup-3.bin">Simul-Setup-3.bin</a><a href="https://github.com/usesimul/usesimul.github.io/releases/download/v0.0.1/Simul-Setup-4.bin">Simul-Setup-4.bin</a><a href="https://github.com/usesimul/usesimul.github.io/releases/download/v0.0.1/INSTALL.txt">安装说明</a><a href="https://github.com/usesimul/usesimul.github.io/releases/download/v0.0.1/SHA256SUMS.txt">校验值</a></div>
+      <div class="meta"><span>Windows 10（1809 以上）和 11，64 位</span><span>空闲磁盘 10 GB</span><span>有 NVIDIA 显卡更快，没有也能用</span></div>
+      <div class="meta"><span>安装包没有签名，Windows 提示时点「更多信息」再点「仍要运行」</span><span>译音要先装 <a href="https://vb-audio.com/Cable/">VB-CABLE</a>，只看字幕不需要</span><span>窗口需要 Edge WebView2，Windows 11 自带</span></div>
     </div>
     <div class="panel" id="feedback">
       <span class="soon">欢迎直说</span>
